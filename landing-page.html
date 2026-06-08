@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOBAPP - Mobile App Landing Page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #F7F7F7; color: #333; }
+
+        /* Hero */
+        .hero {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #7B3FA1, #E1338F);
+            color: #FFFFFF;
+            display: flex; flex-direction: column;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 20px 60px;
+        }
+        .logo { font-size: 1.5rem; font-weight: 800; letter-spacing: 2px; }
+        .nav-menu { display: flex; gap: 30px; list-style: none; }
+        .nav-menu a { color: #fff; text-decoration: none; font-weight: 500; opacity: 0.85; transition: 0.2s; }
+        .nav-menu a:hover { opacity: 1; }
+        .btn-outline {
+            border: 2px solid #fff; background: transparent; color: #fff;
+            padding: 8px 24px; border-radius: 50px; font-weight: 600;
+            cursor: pointer; transition: 0.2s; font-size: 0.95rem;
+        }
+        .btn-outline:hover { background: #fff; color: #7B3FA1; }
+
+        /* Hero content */
+        .hero-content {
+            flex: 1; display: flex; flex-direction: column;
+            align-items: center; justify-content: center;
+            text-align: center; padding: 40px 20px 80px;
+        }
+        .hero-content h1 {
+            font-size: 3rem; font-weight: 800; max-width: 700px;
+            line-height: 1.2; margin-bottom: 20px;
+        }
+        .hero-content p {
+            font-size: 1.15rem; max-width: 550px; opacity: 0.9;
+            line-height: 1.6; margin-bottom: 40px;
+        }
+        .hero-content .mockup {
+            width: 260px; height: 500px;
+            background: rgba(255,255,255,0.15);
+            border-radius: 30px; border: 3px solid rgba(255,255,255,0.3);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 0.9rem; opacity: 0.7;
+        }
+
+        /* Brands strip */
+        .brands {
+            background: #FFFFFF; padding: 40px 60px;
+            display: flex; justify-content: center; gap: 50px; flex-wrap: wrap;
+        }
+        .brand-logo {
+            font-size: 1.1rem; font-weight: 700; color: #aaa;
+            letter-spacing: 1px; text-transform: uppercase;
+        }
+
+        /* Features */
+        .features {
+            background: #F8F8F8; padding: 80px 60px; text-align: center;
+        }
+        .features .subtitle {
+            color: #E1338F; font-weight: 600; font-size: 0.95rem;
+            text-transform: uppercase; letter-spacing: 2px; margin-bottom: 8px;
+        }
+        .features h2 {
+            font-size: 2.2rem; font-weight: 700; margin-bottom: 50px;
+        }
+        .feature-grid {
+            display: grid; grid-template-columns: repeat(3, 1fr);
+            gap: 30px; max-width: 900px; margin: 0 auto;
+        }
+        .feature-card {
+            background: #fff; border-radius: 16px; padding: 40px 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05); transition: 0.2s;
+        }
+        .feature-card:hover { transform: translateY(-5px); box-shadow: 0 8px 30px rgba(0,0,0,0.1); }
+        .feature-card i {
+            font-size: 2.5rem; color: #7B3FA1; margin-bottom: 20px;
+        }
+        .feature-card h3 { font-size: 1.3rem; margin-bottom: 12px; }
+        .feature-card p { color: #666; line-height: 1.6; }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .navbar { padding: 15px 20px; flex-wrap: wrap; gap: 15px; }
+            .nav-menu { display: none; }
+            .hero-content h1 { font-size: 2rem; }
+            .brands { padding: 30px 20px; gap: 30px; }
+            .features { padding: 50px 20px; }
+            .feature-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <nav class="navbar">
+            <div class="logo">MOBAPP</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="btn-outline">Download</button>
+        </nav>
+
+        <div class="hero-content">
+            <h1>Mobile App Landing Page Template</h1>
+            <p>The one and only solution for any kind of mobile app landing needs. Just change the screenshots and texts and you are good to go.</p>
+            <div class="mockup">📱 iPhone Mockup</div>
+        </div>
+    </section>
+
+    <!-- Brands Strip -->
+    <section class="brands">
+        <span class="brand-logo">Company 1</span>
+        <span class="brand-logo">Company 2</span>
+        <span class="brand-logo">Company 3</span>
+        <span class="brand-logo">Company 4</span>
+        <span class="brand-logo">Company 5</span>
+        <span class="brand-logo">Company 6</span>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <p class="subtitle">Highlights</p>
+        <h2>Features you love</h2>
+        <div class="feature-grid">
+            <div class="feature-card">
+                <i class="fa-regular fa-face-smile"></i>
+                <h3>Simple</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-gear"></i>
+                <h3>Customize</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+            <div class="feature-card">
+                <i class="fa-solid fa-lock"></i>
+                <h3>Secure</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
